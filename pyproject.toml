@@ -1,0 +1,29 @@
+[project]
+name = "genai-ticket-extracter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=3.1.2",
+]
+
+[project.scripts]
+genai-ticket-extracter = "genai_ticket_extracter:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "pandas-stubs>=3.1.2.261202",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+[tool.ruff]
+line-length=88
+
+[tool.mypy]
+strict=true
