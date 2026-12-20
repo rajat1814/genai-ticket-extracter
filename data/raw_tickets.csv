@@ -1,5 +1,5 @@
 ticket_id,customer_email,subject,body,created_at
-101,  ALICE@Example.COM , Billing Issue , "  I was charged TWICE for my Pro plan!! Please refund. ",2026-12-01 10:15:00
+101,ALICE@Example.COM,Billing Issue,"I was charged TWICE for my Pro plan!! Please refund.",2026-12-01 10:15:00
 102,bob@test.org,bug report,"App crashes every time I export PDF   ",2026-12-01 11:30:00
 103,,Feature Request,"Can you add dark mode to the dashboard?",2026-12-02 09:00:00
 104,charlie@domain.com,   ,"   ",2026-12-02 14:20:00
